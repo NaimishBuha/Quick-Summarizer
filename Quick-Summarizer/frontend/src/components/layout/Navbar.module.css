@@ -1,0 +1,130 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+.logo strong { color: var(--accent); }
+.logo:hover { color: var(--text-primary); }
+
+.logoIcon {
+  color: var(--accent);
+  font-size: 1.3rem;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.link:hover, .link.active {
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+}
+
+.link.active { color: var(--accent); }
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  transition: var(--transition);
+}
+.iconBtn:hover { color: var(--text-primary); background: var(--bg-elevated); }
+
+.userMenu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.username {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  padding: 5px 10px;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.authLinks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.loginLink {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 6px 14px;
+}
+.loginLink:hover { color: var(--text-primary); }
+
+.registerBtn {
+  font-size: 0.88rem;
+  font-weight: 500;
+  background: var(--accent);
+  color: #fff;
+  padding: 7px 16px;
+  border-radius: var(--radius-md);
+  transition: var(--transition);
+}
+.registerBtn:hover { background: var(--accent-hover); color: #fff; transform: translateY(-1px); }
+
+@media (max-width: 640px) {
+  .links .link span { display: none; }
+  .username span { display: none; }
+  .registerBtn { display: none; }
+}

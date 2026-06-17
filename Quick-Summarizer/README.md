@@ -129,7 +129,7 @@ Quick-Summarizer/
 ### 1. Clone
 
 ```bash
-git clone https://github.com/yourusername/Quick-Summarizer.git
+git clone https://github.com/NaimishBuha/Quick-Summarizer.git
 cd Quick-Summarizer
 ```
 
